@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#090516">
+  <title>Valarmathi | A Universe of Wishes</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- STAR BACKGROUND -->
+  <canvas id="starCanvas"></canvas>
+  <div class="nebula"></div>
+
+  <!-- INTRO SCREEN -->
+  <div id="intro" class="intro-screen">
+
+    <div class="intro-content">
+      <span class="intro-label">A SPECIAL UNIVERSE WAS CREATED FOR</span>
+
+      <h1 class="intro-name">Valarmathi</h1>
+
+      <div class="intro-line"></div>
+
+      <p>One soul. A million beautiful memories.</p>
+
+      <button id="enterBtn" class="magic-btn">
+        ENTER YOUR UNIVERSE ✨
+      </button>
+    </div>
+
+    <div class="intro-bottom">
+      MADE WITH LOVE BY YOUR BROTHER
+    </div>
+
+  </div>
+
+
+  <!-- MAIN WEBSITE -->
+  <main id="mainContent" class="hidden">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+      <div class="logo">V<span>✦</span></div>
+
+      <button id="musicBtn" class="music-btn">
+        ♫ MUSIC OFF
+      </button>
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <span class="eyebrow">
+          ✧ TODAY IS ALL ABOUT YOU ✧
+        </span>
+
+        <h1>
+          Happy Birthday
+          <span>Valarmathi</span>
+        </h1>
+
+        <p class="hero-description">
+          Somewhere between the stars and dreams,
+          there is a beautiful soul like you.
+        </p>
+
+        <p class="tamil">
+          இனிய பிறந்தநாள் வாழ்த்துகள்! ❤️
+        </p>
+
+        <button class="outline-btn"
+          onclick="goToSection('memories')">
+          EXPLORE YOUR MEMORIES ↓
+        </button>
+
+      </div>
+
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+
+      <div class="floating-star star-one">✦</div>
+      <div class="floating-star star-two">✧</div>
+      <div class="floating-star star-three">✦</div>
+
+    </section>
+
+
+    <!-- BIRTHDAY MESSAGE -->
+    <section class="section letter-section" id="letter">
+
+      <div class="section-heading">
+        <span>01 — A MESSAGE FROM MY HEART</span>
+        <h2>Words I want you to know</h2>
+      </div>
+
+      <div class="glass-card letter-card">
+
+        <div class="quote-mark">“</div>
+
+        <h3>Dear Valarmathi,</h3>
+
+        <p>
+          Some people make our world more beautiful
+          without even trying. You are one of those people.
+        </p>
+
+        <p>
+          I may not express everything every day,
+          but you will always have a special place in my heart.
+          I wish you happiness, good health, endless success
+          and beautiful moments throughout your life.
+        </p>
+
+        <p class="tamil">
+          என் அன்பு சகோதரிக்கு இனிய பிறந்தநாள் வாழ்த்துகள்! ❤️
+          உன் வாழ்க்கையில் மகிழ்ச்சி, அன்பு, ஆரோக்கியம்,
+          வெற்றி அனைத்தும் நிறைந்திருக்கட்டும்.
+          நீ நினைக்கும் எல்லா நல்ல கனவுகளும் நனவாகட்டும்.
+          எப்போதும் இப்படியே சிரித்துக்கொண்டே இரு!
+        </p>
+
+        <div class="signature">
+          Forever your brother ♡
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- MEMORIES -->
+    <section class="section" id="memories">
+
+      <div class="section-heading">
+        <span>02 — OUR LITTLE UNIVERSE</span>
+        <h2>Beautiful Memories</h2>
+        <p>Every picture has a story. Every moment is precious.</p>
+      </div>
+
+      <div class="gallery">
+
+        <div class="memory-card">
+          <img src="assets/photo-1.jpeg"
+               alt="Our first memory">
+          <div class="memory-caption">
+            <span>MEMORY 01</span>
+            A beautiful moment
+          </div>
+        </div>
+
+        <div class="memory-card">
+          <img src="assets/photo-2.jpeg"
+               alt="A special memory">
+          <div class="memory-caption">
+            <span>MEMORY 02</span>
+            A moment to remember
+          </div>
+        </div>
+
+        <div class="memory-card">
+          <img src="assets/photo-3.jpeg"
+               alt="A favourite memory">
+          <div class="memory-caption">
+            <span>MEMORY 03</span>
+            Forever special
+          </div>
+        </div>
+
+      </div>
+
+      <p class="gallery-note">
+        Replace these three photos with your favourite pictures.
+      </p>
+
+    </section>
+
+
+    <!-- CAKE -->
+    <section class="section cake-section" id="cake">
+
+      <div class="section-heading">
+        <span>03 — MAKE A WISH</span>
+        <h2>A Little Birthday Magic</h2>
+        <p>Close your eyes. Think of your biggest dream.</p>
+      </div>
+
+      <div class="cake-area">
+
+        <div class="cake">
+
+          <div class="flame" id="flame"></div>
+          <div class="candle"></div>
+
+          <div class="icing"></div>
+          <div class="cake-top"></div>
+          <div class="cake-bottom"></div>
+          <div class="plate"></div>
+
+        </div>
+
+        <button id="wishBtn" class="magic-btn">
+          BLOW THE CANDLE ✨
+        </button>
+
+        <p id="wishMessage">
+          A thousand wishes for you, Valarmathi.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- GIFT -->
+    <section class="section gift-section" id="gift">
+
+      <div class="section-heading">
+        <span>04 — YOUR FINAL SURPRISE</span>
+        <h2>A Gift From My Heart</h2>
+        <p>Something special is waiting for you.</p>
+      </div>
+
+      <div class="gift-area">
+
+        <div id="giftBox" class="gift-box">
+          <div class="gift-lid"></div>
+          <div class="gift-body"></div>
+          <div class="gift-ribbon"></div>
+        </div>
+
+        <button id="giftBtn" class="magic-btn">
+          UNLOCK YOUR SURPRISE 💜
+        </button>
+
+        <div id="finalMessage" class="final-message">
+
+          <h2>You Are One Of A Kind ❤️</h2>
+
+          <p>
+            No matter where life takes us,
+            remember that you will always have
+            someone cheering for you.
+          </p>
+
+          <p>
+            Keep dreaming. Keep smiling.
+            Keep shining like the brightest star.
+          </p>
+
+          <p class="tamil">
+            நீ எப்போதும் மகிழ்ச்சியாக இருக்க வேண்டும்.
+            உன் கனவுகள் அனைத்தும் நனவாக வேண்டும்.
+            என்றும் உன் அன்பான தம்பி உன்னுடன் இருப்பான்! ❤️
+          </p>
+
+          <h3>HAPPY BIRTHDAY, VALARMATHI! ✨</h3>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+      <div class="footer-star">✦</div>
+
+      <h2>Made For Valarmathi</h2>
+
+      <p>
+        A small website, with an infinite amount of love.
+      </p>
+
+      <span>WITH LOVE, YOUR BROTHER ❤️</span>
+
+    </footer>
+
+  </main>
+
+
+  <audio id="birthdayAudio" loop>
+    <source src="assets/birthday-music.mp3"
+            type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
